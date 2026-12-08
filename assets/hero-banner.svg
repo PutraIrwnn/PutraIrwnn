@@ -1,80 +1,47 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 260" width="900" height="260" role="img" aria-label="Satya Putra Irawan — Web Developer, Backend and AI Systems Engineer">
-  <defs>
-    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#0b1017"/>
-      <stop offset="55%" stop-color="#111823"/>
-      <stop offset="100%" stop-color="#0d151d"/>
-    </linearGradient>
-    <linearGradient id="accentLine" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#3fb950"/>
-      <stop offset="50%" stop-color="#58a6ff"/>
-      <stop offset="100%" stop-color="#a371f7"/>
-    </linearGradient>
-    <pattern id="gridPattern" width="32" height="32" patternUnits="userSpaceOnUse">
-      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#1e2736" stroke-width="1"/>
-    </pattern>
-  </defs>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 240" width="900" height="240" role="img" aria-label="Satya Putra Irawan - Web Developer, Backend and AI Systems Engineer">
+  <!-- Matte obsidian canvas (fits both GitHub Light and Dark themes) -->
+  <rect x="1" y="1" width="898" height="238" rx="10" fill="#111318" stroke="#5D677A" stroke-width="1"/>
 
-  <!-- Outer card -->
-  <rect x="1" y="1" width="898" height="258" rx="16" fill="url(#bgGrad)" stroke="#2b3648" stroke-width="1.5"/>
-  <rect x="2" y="2" width="896" height="256" rx="15" fill="url(#gridPattern)" opacity="0.45"/>
-
-  <!-- Subtle top accent bar -->
-  <rect x="32" y="22" width="132" height="3" rx="1.5" fill="url(#accentLine)"/>
-
-  <!-- Window dots -->
-  <circle cx="840" cy="24" r="4.5" fill="#303b4e"/>
-  <circle cx="856" cy="24" r="4.5" fill="#303b4e"/>
-  <circle cx="872" cy="24" r="4.5" fill="#3fb950"/>
-
-  <!-- Prompt eyebrow -->
-  <text x="32" y="54" fill="#3fb950" font-family="'Consolas', 'Courier New', monospace" font-size="13" font-weight="700">
-    ~/putrairwnn
-  </text>
-  <text x="124" y="54" fill="#8b949e" font-family="'Consolas', 'Courier New', monospace" font-size="13">
-    $ whoami --focus=backend,ai-engineering,agents
+  <!-- Left column: Primary editorial hierarchy -->
+  <text x="40" y="54" fill="#E59B4D" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="13" font-weight="600">
+    Satya Putra Irawan (@PutraIrwnn)
   </text>
 
-  <!-- Main Heading -->
-  <text x="32" y="106" fill="#f0f6fc" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="36" font-weight="800" letter-spacing="-0.5">
-    Satya Putra Irawan
+  <text x="40" y="98" fill="#F3F4F6" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="34" font-weight="700" letter-spacing="-0.4">
+    Backend &amp; AI Systems Engineer
   </text>
 
-  <!-- Role Subtitle -->
-  <text x="32" y="138" fill="#58a6ff" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="18" font-weight="600">
-    Web Developer  |  Backend &amp; AI Systems Engineer
+  <!-- Single deliberate copper rule separating title from thesis -->
+  <line x1="40" y1="118" x2="108" y2="118" stroke="#E59B4D" stroke-width="2.5"/>
+
+  <text x="40" y="150" fill="#C2C8D4" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="15">
+    Web applications, server-authoritative WebSocket engines,
+  </text>
+  <text x="40" y="173" fill="#C2C8D4" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="15">
+    and verifiable AI agent workflows in production.
   </text>
 
-  <!-- Value Prop -->
-  <text x="32" y="168" fill="#9da7b3" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="14">
-    Building resilient APIs, real-time WebSocket engines, and deterministic AI agent workflows.
+  <text x="40" y="208" fill="#C2C8D4" font-family="'Consolas', 'Courier New', monospace" font-size="12">
+    Indonesia (UTC+7)  ·  TypeScript · Node.js · Gemini API
   </text>
 
-  <!-- Bottom Focus Pills -->
-  <g transform="translate(32, 192)" font-family="'Consolas', 'Courier New', monospace" font-size="12" font-weight="600">
-    <rect x="0" y="0" width="166" height="30" rx="8" fill="#13221a" stroke="#2ea043" stroke-width="1"/>
-    <circle cx="14" cy="15" r="3.5" fill="#3fb950"/>
-    <text x="26" y="19" fill="#b7f0c2">Backend Architecture</text>
+  <!-- Vertical structural divider -->
+  <line x1="590" y1="36" x2="590" y2="222" stroke="#5D677A" stroke-width="1"/>
 
-    <rect x="178" y="0" width="152" height="30" rx="8" fill="#121d2f" stroke="#388bfd" stroke-width="1"/>
-    <circle cx="192" cy="15" r="3.5" fill="#58a6ff"/>
-    <text x="204" y="19" fill="#c1dcff">AI Engineering</text>
+  <!-- Right column: Structured architectural index (flat, zero dots/glows) -->
+  <g transform="translate(616, 48)" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif">
+    <text x="0" y="14" fill="#E59B4D" font-size="11" font-weight="700">PRIMARY FOCUS</text>
 
-    <rect x="342" y="0" width="186" height="30" rx="8" fill="#1d182b" stroke="#8957e5" stroke-width="1"/>
-    <circle cx="356" cy="15" r="3.5" fill="#a371f7"/>
-    <text x="368" y="19" fill="#dfd0ff">Agentic Workflows</text>
+    <line x1="0" y1="26" x2="244" y2="26" stroke="#5D677A" stroke-width="1"/>
+    <text x="0" y="48" fill="#F3F4F6" font-size="13" font-weight="600">Backend Architecture</text>
+    <text x="0" y="66" fill="#C2C8D4" font-size="12">APIs, WebSocket state, fail-closed auth</text>
 
-    <rect x="540" y="0" width="156" height="30" rx="8" fill="#1e1b14" stroke="#9e6a03" stroke-width="1"/>
-    <circle cx="554" cy="15" r="3.5" fill="#d29922"/>
-    <text x="566" y="19" fill="#f2d594">Indonesia (UTC+7)</text>
+    <line x1="0" y1="82" x2="244" y2="82" stroke="#5D677A" stroke-width="1"/>
+    <text x="0" y="104" fill="#F3F4F6" font-size="13" font-weight="600">AI Engineering</text>
+    <text x="0" y="122" fill="#C2C8D4" font-size="12">LLM orchestration, memory, hybrid bots</text>
+
+    <line x1="0" y1="138" x2="244" y2="138" stroke="#5D677A" stroke-width="1"/>
+    <text x="0" y="160" fill="#F3F4F6" font-size="13" font-weight="600">Agentic Discipline</text>
+    <text x="0" y="178" fill="#C2C8D4" font-size="12">Scoped specs &amp; automated verification</text>
   </g>
-
-  <!-- Right side mini terminal stat card -->
-  <rect x="708" y="64" width="164" height="114" rx="10" fill="#0d1117" stroke="#2b3648" stroke-width="1"/>
-  <text x="722" y="86" fill="#8b949e" font-family="'Consolas', 'Courier New', monospace" font-size="11">CORE INVARIANTS</text>
-  <line x1="722" y1="94" x2="858" y2="94" stroke="#212834" stroke-width="1"/>
-  <text x="722" y="114" fill="#3fb950" font-family="'Consolas', 'Courier New', monospace" font-size="12">✓ Server-Auth</text>
-  <text x="722" y="134" fill="#58a6ff" font-family="'Consolas', 'Courier New', monospace" font-size="12">✓ Guarded Tools</text>
-  <text x="722" y="154" fill="#a371f7" font-family="'Consolas', 'Courier New', monospace" font-size="12">✓ Spec -&gt; Verify</text>
-  <text x="722" y="170" fill="#6e7681" font-family="'Consolas', 'Courier New', monospace" font-size="10">status: shipping</text>
 </svg>
