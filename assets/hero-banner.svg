@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 260" width="900" height="260" role="img" aria-label="Satya Putra Irawan — Web Developer, Backend and AI Systems Engineer">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0b1017"/>
+      <stop offset="55%" stop-color="#111823"/>
+      <stop offset="100%" stop-color="#0d151d"/>
+    </linearGradient>
+    <linearGradient id="accentLine" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#3fb950"/>
+      <stop offset="50%" stop-color="#58a6ff"/>
+      <stop offset="100%" stop-color="#a371f7"/>
+    </linearGradient>
+    <pattern id="gridPattern" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#1e2736" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <!-- Outer card -->
+  <rect x="1" y="1" width="898" height="258" rx="16" fill="url(#bgGrad)" stroke="#2b3648" stroke-width="1.5"/>
+  <rect x="2" y="2" width="896" height="256" rx="15" fill="url(#gridPattern)" opacity="0.45"/>
+
+  <!-- Subtle top accent bar -->
+  <rect x="32" y="22" width="132" height="3" rx="1.5" fill="url(#accentLine)"/>
+
+  <!-- Window dots -->
+  <circle cx="840" cy="24" r="4.5" fill="#303b4e"/>
+  <circle cx="856" cy="24" r="4.5" fill="#303b4e"/>
+  <circle cx="872" cy="24" r="4.5" fill="#3fb950"/>
+
+  <!-- Prompt eyebrow -->
+  <text x="32" y="54" fill="#3fb950" font-family="'Consolas', 'Courier New', monospace" font-size="13" font-weight="700">
+    ~/putrairwnn
+  </text>
+  <text x="124" y="54" fill="#8b949e" font-family="'Consolas', 'Courier New', monospace" font-size="13">
+    $ whoami --focus=backend,ai-engineering,agents
+  </text>
+
+  <!-- Main Heading -->
+  <text x="32" y="106" fill="#f0f6fc" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="36" font-weight="800" letter-spacing="-0.5">
+    Satya Putra Irawan
+  </text>
+
+  <!-- Role Subtitle -->
+  <text x="32" y="138" fill="#58a6ff" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="18" font-weight="600">
+    Web Developer  |  Backend &amp; AI Systems Engineer
+  </text>
+
+  <!-- Value Prop -->
+  <text x="32" y="168" fill="#9da7b3" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="14">
+    Building resilient APIs, real-time WebSocket engines, and deterministic AI agent workflows.
+  </text>
+
+  <!-- Bottom Focus Pills -->
+  <g transform="translate(32, 192)" font-family="'Consolas', 'Courier New', monospace" font-size="12" font-weight="600">
+    <rect x="0" y="0" width="166" height="30" rx="8" fill="#13221a" stroke="#2ea043" stroke-width="1"/>
+    <circle cx="14" cy="15" r="3.5" fill="#3fb950"/>
+    <text x="26" y="19" fill="#b7f0c2">Backend Architecture</text>
+
+    <rect x="178" y="0" width="152" height="30" rx="8" fill="#121d2f" stroke="#388bfd" stroke-width="1"/>
+    <circle cx="192" cy="15" r="3.5" fill="#58a6ff"/>
+    <text x="204" y="19" fill="#c1dcff">AI Engineering</text>
+
+    <rect x="342" y="0" width="186" height="30" rx="8" fill="#1d182b" stroke="#8957e5" stroke-width="1"/>
+    <circle cx="356" cy="15" r="3.5" fill="#a371f7"/>
+    <text x="368" y="19" fill="#dfd0ff">Agentic Workflows</text>
+
+    <rect x="540" y="0" width="156" height="30" rx="8" fill="#1e1b14" stroke="#9e6a03" stroke-width="1"/>
+    <circle cx="554" cy="15" r="3.5" fill="#d29922"/>
+    <text x="566" y="19" fill="#f2d594">Indonesia (UTC+7)</text>
+  </g>
+
+  <!-- Right side mini terminal stat card -->
+  <rect x="708" y="64" width="164" height="114" rx="10" fill="#0d1117" stroke="#2b3648" stroke-width="1"/>
+  <text x="722" y="86" fill="#8b949e" font-family="'Consolas', 'Courier New', monospace" font-size="11">CORE INVARIANTS</text>
+  <line x1="722" y1="94" x2="858" y2="94" stroke="#212834" stroke-width="1"/>
+  <text x="722" y="114" fill="#3fb950" font-family="'Consolas', 'Courier New', monospace" font-size="12">✓ Server-Auth</text>
+  <text x="722" y="134" fill="#58a6ff" font-family="'Consolas', 'Courier New', monospace" font-size="12">✓ Guarded Tools</text>
+  <text x="722" y="154" fill="#a371f7" font-family="'Consolas', 'Courier New', monospace" font-size="12">✓ Spec -&gt; Verify</text>
+  <text x="722" y="170" fill="#6e7681" font-family="'Consolas', 'Courier New', monospace" font-size="10">status: shipping</text>
+</svg>

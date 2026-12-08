@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 220" width="900" height="220" role="img" aria-label="Effective AI Agent Engineering Pipeline">
+  <defs>
+    <linearGradient id="wfBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0b1017"/>
+      <stop offset="100%" stop-color="#101722"/>
+    </linearGradient>
+    <marker id="arrowBlue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 8 5 L 0 9 z" fill="#58a6ff"/>
+    </marker>
+  </defs>
+
+  <rect x="1" y="1" width="898" height="218" rx="14" fill="url(#wfBg)" stroke="#2b3648" stroke-width="1.5"/>
+
+  <!-- Header -->
+  <text x="26" y="34" fill="#e6edf3" font-family="'Segoe UI', -apple-system, Helvetica, Arial, sans-serif" font-size="15" font-weight="700">
+    AI Agent Engineering Loop — From Context to Verified Code
+  </text>
+  <text x="874" y="34" text-anchor="end" fill="#3fb950" font-family="'Consolas', 'Courier New', monospace" font-size="12" font-weight="700">
+    NO BLIND VIBE-CODING
+  </text>
+
+  <!-- Step 1 -->
+  <rect x="26" y="56" width="194" height="136" rx="10" fill="#121a24" stroke="#2ea043" stroke-width="1.2"/>
+  <text x="42" y="80" fill="#3fb950" font-family="'Consolas', 'Courier New', monospace" font-size="11" font-weight="700">01 / SPEC &amp; CONTEXT</text>
+  <text x="42" y="106" fill="#f0f6fc" font-family="'Segoe UI', Arial, sans-serif" font-size="15" font-weight="700">Define Boundaries</text>
+  <text x="42" y="129" fill="#9da7b3" font-family="'Segoe UI', Arial, sans-serif" font-size="12">Invariants, API contracts,</text>
+  <text x="42" y="147" fill="#9da7b3" font-family="'Segoe UI', Arial, sans-serif" font-size="12">exact files, and failure</text>
+  <text x="42" y="165" fill="#9da7b3" font-family="'Segoe UI', Arial, sans-serif" font-size="12">modes pinned upfront.</text>
+
+  <line x1="224" y1="124" x2="242" y2="124" stroke="#58a6ff" stroke-width="2" marker-end="url(#arrowBlue)"/>
+
+  <!-- Step 2 -->
+  <rect x="246" y="56" width="194" height="136" rx="10" fill="#121a24" stroke="#388bfd" stroke-width="1.2"/>
+  <text x="262" y="80" fill="#58a6ff" font-family="'Consolas', 'Courier New', monospace" font-size="11" font-weight="700">02 / GUARDRAILS</text>
+  <text x="262" y="106" fill="#f0f6fc" font-family="'Segoe UI', Arial, sans-serif" font-size="15" font-weight="700">Scope &amp; Tools</text>
+  <text x="262" y="129" fill="#9da7b3" font-family="'Segoe UI', Arial, sans-serif" font-size="12">Least-privilege tool access,</text>
+  <text x="262" y="147" fill="#9da7b3" font-family="'Segoe UI', Arial, sans-serif" font-size="12">read-before-edit discipline,</text>
+  <text x="262" y="165" fill="#9da7b3" font-family="'Segoe UI', Arial, sans-serif" font-size="12">and fail-closed auth checks.</text>
+
+  <line x1="444" y1="124" x2="462" y2="124" stroke="#58a6ff" stroke-width="2" marker-end="url(#arrowBlue)"/>
+
+  <!-- Step 3 -->
+  <rect x="466" y="56" width="194" height="136" rx="10" fill="#121a24" stroke="#8957e5" stroke-width="1.2"/>
+  <text x="482" y="80" fill="#a371f7" font-family="'Consolas', 'Courier New', monospace" font-size="11" font-weight="700">03 / EXECUTION</text>
+  <text x="482" y="106" fill="#f0f6fc" font-family="'Segoe UI', Arial, sans-serif" font-size="15" font-weight="700">Atomic Iteration</text>
+  <text x="482" y="129" fill="#9da7b3" font-family="'Segoe UI', Arial, sans-serif" font-size="12">Small composable diffs,</text>
+  <text x="482" y="147" fill="#9da7b3" font-family="'Segoe UI', Arial, sans-serif" font-size="12">isolated sub-tasks, and</text>
+  <text x="482" y="165" fill="#9da7b3" font-family="'Segoe UI', Arial, sans-serif" font-size="12">structured tool outputs.</text>
+
+  <line x1="664" y1="124" x2="682" y2="124" stroke="#58a6ff" stroke-width="2" marker-end="url(#arrowBlue)"/>
+
+  <!-- Step 4 -->
+  <rect x="686" y="56" width="188" height="136" rx="10" fill="#121a24" stroke="#d29922" stroke-width="1.2"/>
+  <text x="702" y="80" fill="#d29922" font-family="'Consolas', 'Courier New', monospace" font-size="11" font-weight="700">04 / VERIFICATION</text>
+  <text x="702" y="106" fill="#f0f6fc" font-family="'Segoe UI', Arial, sans-serif" font-size="15" font-weight="700">Deterministic Gate</text>
+  <text x="702" y="129" fill="#9da7b3" font-family="'Segoe UI', Arial, sans-serif" font-size="12">Strict TypeScript, unit &amp;</text>
+  <text x="702" y="147" fill="#9da7b3" font-family="'Segoe UI', Arial, sans-serif" font-size="12">fuzz invariants, Playwright</text>
+  <text x="702" y="165" fill="#9da7b3" font-family="'Segoe UI', Arial, sans-serif" font-size="12">E2E, and human diff review.</text>
+</svg>
